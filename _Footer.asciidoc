@@ -1,0 +1,2 @@
+image::images/PlinkProxy-icon.png["PlinkProxy Icon", 48,48,role="center"]
+
