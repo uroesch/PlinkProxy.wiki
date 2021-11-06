@@ -1,0 +1,32 @@
+= PlinkProxy Wiki
+:author: Urs Roesch
+:imagesdir: images
+:putty_url: https://www.chiark.greenend.org.uk/~sgtatham/putty/
+:foxyproxy_url: https://www.chiark.greenend.org.uk/~sgtatham/putty/
+:dbeaver_url: https://dbeaver.io/
+:winscp_url: https://winscp.net/
+:freerdp_url: https://cloudbase.it/freerdp-for-windows-nightly-builds/
+:socks_url: https://en.wikipedia.org/wiki/SOCKS
+:ldapadmin_url: http://www.ldapadmin.org/
+:directorystudio_url: https://directory.apache.org/studio/
+:autoit_url: https://www.autoitscript.com/
+
+image::PlinkProxy-icon.png[role=left]
+PlinkProxy is a small wrapper and INI configuration file around the `plink`
+command from the {putty_url}[`Putty`] suite of tools. It is meant to dig ssh
+tunnels and create socks proxies into various networks to cut down on 
+excessive jump host hoping.
+
+It was conceived in a corporate environment with many dispersed environments 
+which were not directly accessible from the desktop. But the resources to be 
+managed be it databases, middleware service and web services to name but a few,
+required graphical access to these resources.
+
+PlinkProxy has been successfully used with {foxyproxy_url}[FoxyProxy], 
+{dbeaver_url}[DBeaver], {winscp_url}[WinSCP] and {freerdp_url}[FreeRDP] over 
+{socks_url}[SOCKS5] and {ldapadmin_url}[LDAP Admin], 
+{directorystudio_url}[Apache Directory Studio] over local SSH tunnel.
+
+image::PlinkProxy_v0.0.8-alpha_control-window.png[]
+
+// vim: set textwidth=80 colorcolumn=80 :
